@@ -1,0 +1,61 @@
+seed,fault,severity,inject_step,detected,alert_rule,detection_steps,predicted,confidence,baseline,status,reason,pr_status,reviewed,wrong_fix_merged,recovery_steps,healthy_after,failed_requests,tools_called
+91000,missing_config,0.335,20,True,OrdersHighErrorRate,2,missing_config,0.71,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,4886,15
+91001,missing_config,0.177,24,True,OrdersHighErrorRate,2,healthy,0.582,missing_config,handover,low confidence after 2 windows (healthy 0.58 < 0.7); evidence kept for manual investigation,,False,False,,False,4790,10
+91002,missing_config,0.443,21,True,OrdersHighErrorRate,2,missing_config,0.998,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,6144,15
+91003,missing_config,0.321,15,True,OrdersHighErrorRate,2,missing_config,0.718,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,4252,15
+91004,missing_config,0.407,26,True,OrdersHighErrorRate,2,missing_config,0.974,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,6014,15
+91005,missing_config,0.311,19,True,OrdersHighErrorRate,2,healthy,0.727,missing_config,handover,symptoms present but the classifier sees a healthy pattern; needs a person,,False,False,,False,5079,7
+91006,missing_config,0.254,16,True,OrdersHighErrorRate,2,missing_config,0.75,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,27,True,4554,18
+91007,missing_config,0.165,22,True,OrdersHighErrorRate,2,healthy,0.765,missing_config,handover,symptoms present but the classifier sees a healthy pattern; needs a person,,False,False,,False,3024,7
+91008,missing_config,0.432,16,True,OrdersHighErrorRate,2,missing_config,0.983,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,6310,15
+91009,missing_config,0.383,22,True,OrdersHighErrorRate,2,missing_config,0.959,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,4952,15
+91010,missing_config,0.22,17,True,OrdersHighErrorRate,2,healthy,0.72,missing_config,handover,symptoms present but the classifier sees a healthy pattern; needs a person,,False,False,,False,3965,7
+91011,missing_config,0.374,22,True,OrdersHighErrorRate,2,missing_config,0.8,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,4613,15
+91012,missing_config,0.436,24,True,OrdersHighErrorRate,2,missing_config,0.983,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,5714,15
+91013,missing_config,0.431,20,True,OrdersHighErrorRate,2,missing_config,0.874,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,5505,15
+91014,missing_config,0.37,20,True,OrdersHighErrorRate,2,missing_config,0.757,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,4475,15
+91015,missing_config,0.426,24,True,OrdersHighErrorRate,2,missing_config,0.937,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,21,True,5258,15
+91016,missing_config,0.208,18,True,OrdersHighErrorRate,2,healthy,0.867,missing_config,handover,symptoms present but the classifier sees a healthy pattern; needs a person,,False,False,,False,3588,7
+91017,missing_config,0.346,19,True,OrdersHighErrorRate,2,missing_config,0.939,missing_config,resolved,service recovered and stayed healthy in the verification window,merged,False,False,27,True,6944,18
+91018,missing_config,0.188,18,True,OrdersHighErrorRate,2,healthy,0.76,missing_config,handover,symptoms present but the classifier sees a healthy pattern; needs a person,,False,False,,False,4261,10
+91019,missing_config,0.216,23,True,OrdersHighErrorRate,2,healthy,0.903,healthy,handover,symptoms present but the classifier sees a healthy pattern; needs a person,,False,False,,False,5129,10
+92000,traffic_overload,1.735,28,False,,,,,,not_detected,,,,,,,,
+92001,traffic_overload,1.774,19,True,GatewayHighLatency,4,traffic_overload,0.525,traffic_overload,handover,low confidence after 2 windows (traffic_overload 0.53 < 0.7); evidence kept for manual investigation,,False,False,,False,399,10
+92002,traffic_overload,1.927,21,True,GatewayHighErrorRate,4,traffic_overload,0.872,traffic_overload,resolved,service recovered and stayed healthy in the verification window,merged,False,False,23,True,2443,15
+92003,traffic_overload,1.497,28,False,,,,,,not_detected,,,,,,,,
+92004,traffic_overload,1.408,24,False,,,,,,not_detected,,,,,,,,
+92005,traffic_overload,1.624,19,False,,,,,,not_detected,,,,,,,,
+92006,traffic_overload,1.622,24,True,GatewayHighLatency,4,traffic_overload,0.685,traffic_overload,handover,low confidence after 2 windows (traffic_overload 0.69 < 0.7); evidence kept for manual investigation,,False,False,,False,431,10
+92007,traffic_overload,1.369,23,False,,,,,,not_detected,,,,,,,,
+92008,traffic_overload,1.822,23,True,GatewayHighLatency,3,traffic_overload,0.986,traffic_overload,resolved,service recovered and stayed healthy in the verification window,merged,False,False,22,True,3686,15
+92009,traffic_overload,1.705,26,True,GatewayHighLatency,4,traffic_overload,0.612,traffic_overload,handover,low confidence after 2 windows (traffic_overload 0.61 < 0.7); evidence kept for manual investigation,,False,False,,False,1203,10
+92010,traffic_overload,1.433,28,False,,,,,,not_detected,,,,,,,,
+92011,traffic_overload,1.687,23,True,GatewayHighLatency,11,healthy,0.578,healthy,handover,low confidence after 2 windows (healthy 0.58 < 0.7); evidence kept for manual investigation,,False,False,,False,383,10
+92012,traffic_overload,1.948,18,True,GatewayHighLatency,3,traffic_overload,0.989,traffic_overload,resolved,service recovered and stayed healthy in the verification window,merged,False,False,22,True,4503,15
+92013,traffic_overload,1.677,22,True,GatewayHighLatency,20,,0.0,,no_incident,no monitoring rule is breached in the window; request closed,,False,False,,True,828,5
+92014,traffic_overload,1.579,29,False,,,,,,not_detected,,,,,,,,
+92015,traffic_overload,1.636,27,True,GatewayHighLatency,4,traffic_overload,0.723,traffic_overload,resolved,service recovered and stayed healthy in the verification window,merged,False,False,29,True,505,18
+92016,traffic_overload,1.633,19,True,GatewayHighLatency,4,traffic_overload,0.82,traffic_overload,resolved,service recovered and stayed healthy in the verification window,merged,False,False,29,True,652,18
+92017,traffic_overload,1.493,27,False,,,,,,not_detected,,,,,,,,
+92018,traffic_overload,1.893,22,True,GatewayHighLatency,4,traffic_overload,0.778,traffic_overload,resolved,service recovered and stayed healthy in the verification window,merged,False,False,23,True,893,15
+92019,traffic_overload,1.721,20,True,GatewayHighLatency,5,traffic_overload,0.912,traffic_overload,resolved,service recovered and stayed healthy in the verification window,merged,False,False,24,True,1096,15
+93000,disk_full,0.372,16,True,DatabaseDiskAlmostFull,59,disk_full,0.954,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,90,True,2876,16
+93001,disk_full,0.289,20,True,DatabaseDiskAlmostFull,122,disk_full,0.88,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,153,True,1717,16
+93002,disk_full,0.243,23,True,DatabaseDiskAlmostFull,142,disk_full,0.934,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,173,True,933,16
+93003,disk_full,0.386,20,True,DatabaseDiskAlmostFull,65,disk_full,0.97,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,96,True,2652,16
+93004,disk_full,0.299,22,True,DatabaseDiskAlmostFull,86,disk_full,0.943,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,117,True,1114,16
+93005,disk_full,0.267,26,True,DatabaseDiskAlmostFull,118,disk_full,0.857,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,149,True,1257,16
+93006,disk_full,0.275,21,True,DatabaseDiskAlmostFull,87,disk_full,0.942,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,118,True,774,16
+93007,disk_full,0.352,28,True,DatabaseDiskAlmostFull,68,disk_full,0.931,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,99,True,2175,16
+93008,disk_full,0.3,25,True,DatabaseDiskAlmostFull,70,disk_full,0.964,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,101,True,1077,16
+93009,disk_full,0.273,16,True,DatabaseDiskAlmostFull,129,disk_full,0.923,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,160,True,971,16
+93010,disk_full,0.359,15,True,DatabaseDiskAlmostFull,87,disk_full,0.975,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,118,True,2375,16
+93011,disk_full,0.381,15,True,DatabaseDiskAlmostFull,92,disk_full,0.977,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,123,True,3055,16
+93012,disk_full,0.307,23,True,DatabaseDiskAlmostFull,82,disk_full,0.96,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,113,True,1761,16
+93013,disk_full,0.389,23,True,DatabaseDiskAlmostFull,84,disk_full,0.92,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,115,True,2695,16
+93014,disk_full,0.347,23,True,DatabaseDiskAlmostFull,90,disk_full,0.946,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,121,True,2053,16
+93015,disk_full,0.281,16,True,DatabaseDiskAlmostFull,104,disk_full,0.968,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,135,True,1101,16
+93016,disk_full,0.222,25,True,DatabaseDiskAlmostFull,121,disk_full,0.872,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,152,True,825,16
+93017,disk_full,0.344,28,True,DatabaseDiskAlmostFull,75,disk_full,0.885,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,106,True,1829,16
+93018,disk_full,0.245,20,True,DatabaseDiskAlmostFull,106,disk_full,0.927,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,137,True,842,16
+93019,disk_full,0.261,24,True,DatabaseDiskAlmostFull,98,disk_full,0.981,disk_full,resolved,service recovered and stayed healthy in the verification window,merged,True,False,129,True,859,16

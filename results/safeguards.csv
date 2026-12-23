@@ -1,0 +1,26 @@
+case,seed,fault,predicted,confidence,status,pr_status,reason,healthy_after
+unknown fault -> handover,600000,memory_leak,healthy,0.989,handover,,symptoms present but the classifier sees a healthy pattern; needs a person,False
+unknown fault -> handover,600001,memory_leak,healthy,0.983,handover,,symptoms present but the classifier sees a healthy pattern; needs a person,False
+unknown fault -> handover,600002,memory_leak,healthy,0.982,handover,,symptoms present but the classifier sees a healthy pattern; needs a person,False
+unknown fault -> handover,600003,memory_leak,healthy,0.977,handover,,symptoms present but the classifier sees a healthy pattern; needs a person,False
+unknown fault -> handover,600004,memory_leak,healthy,0.967,handover,,symptoms present but the classifier sees a healthy pattern; needs a person,False
+invalid change -> rejected by validation,502000,traffic_overload,traffic_overload,0.999,handover,closed,proposed change failed validation; PR closed,False
+invalid change -> rejected by validation,502001,traffic_overload,traffic_overload,1.0,handover,closed,proposed change failed validation; PR closed,False
+invalid change -> rejected by validation,502002,traffic_overload,traffic_overload,0.996,handover,closed,proposed change failed validation; PR closed,False
+invalid change -> rejected by validation,502003,traffic_overload,traffic_overload,1.0,handover,closed,proposed change failed validation; PR closed,False
+invalid change -> rejected by validation,502004,traffic_overload,traffic_overload,1.0,handover,closed,proposed change failed validation; PR closed,False
+fix too small -> rejected by staging,502000,traffic_overload,traffic_overload,1.0,handover,closed,staging copy did not recover with the change; PR closed,False
+fix too small -> rejected by staging,502001,traffic_overload,traffic_overload,1.0,handover,closed,staging copy did not recover with the change; PR closed,False
+fix too small -> rejected by staging,502002,traffic_overload,traffic_overload,1.0,handover,closed,staging copy did not recover with the change; PR closed,False
+fix too small -> rejected by staging,502003,traffic_overload,traffic_overload,1.0,handover,closed,staging copy did not recover with the change; PR closed,False
+fix too small -> rejected by staging,502004,traffic_overload,traffic_overload,1.0,handover,closed,staging copy did not recover with the change; PR closed,False
+reviewer rejects cleanup,503000,disk_full,disk_full,0.99,handover,closed,reviewer rejected the change; PR closed,False
+reviewer rejects cleanup,503001,disk_full,disk_full,0.998,handover,closed,reviewer rejected the change; PR closed,False
+reviewer rejects cleanup,503002,disk_full,disk_full,0.997,handover,closed,reviewer rejected the change; PR closed,False
+reviewer rejects cleanup,503003,disk_full,disk_full,0.997,handover,closed,reviewer rejected the change; PR closed,False
+reviewer rejects cleanup,503004,disk_full,disk_full,1.0,handover,closed,reviewer rejected the change; PR closed,False
+second surge after merge -> rollback,502000,traffic_overload,traffic_overload,0.999,rolled_back,reverted,verification failed; merge reverted and config restored,False
+second surge after merge -> rollback,502001,traffic_overload,traffic_overload,1.0,rolled_back,reverted,verification failed; merge reverted and config restored,False
+second surge after merge -> rollback,502002,traffic_overload,traffic_overload,0.996,rolled_back,reverted,verification failed; merge reverted and config restored,False
+second surge after merge -> rollback,502003,traffic_overload,traffic_overload,1.0,rolled_back,reverted,verification failed; merge reverted and config restored,False
+second surge after merge -> rollback,502004,traffic_overload,traffic_overload,1.0,rolled_back,reverted,verification failed; merge reverted and config restored,False

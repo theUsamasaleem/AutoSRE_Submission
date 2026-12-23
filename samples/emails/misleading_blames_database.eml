@@ -1,0 +1,10 @@
+From: Usman Tariq <usman.tariq@dev-team.example>
+To: oncall@lab.local
+Subject: Is the database down?
+
+Hey,
+
+Pages are loading really slowly and I suspect the database. Could you check
+the db? Might be a storage problem.
+
+Usman

@@ -1,0 +1,12 @@
+From: Ayesha Noor <ayesha.noor@marketing.example>
+To: oncall@lab.local
+Subject: Flash sale started, site timing out
+Date: Fri, 20 Nov 2026 21:00:00 +0500
+
+Hi team,
+
+Our 9 pm flash sale went live and the homepage is timing out for a lot of
+users. Some get 503. We expected around three times the normal traffic.
+This is critical, the sale only runs for two hours.
+
+Ayesha

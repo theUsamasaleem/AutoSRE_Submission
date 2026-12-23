@@ -1,0 +1,3 @@
+# AutoSRE needs only NumPy at runtime. pytest is for the tests.
+numpy>=1.21
+pytest>=7.0

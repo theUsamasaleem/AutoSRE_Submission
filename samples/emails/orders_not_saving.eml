@@ -1,0 +1,11 @@
+From: Faraz Ahmed <faraz.ahmed@ops.example>
+To: oncall@lab.local
+Subject: New orders are not being saved
+
+Hi,
+
+Since this morning some new orders are failing to save, and the backup job
+log says "No space left on device". Disk usage on the database server looks
+very high. Please look into it.
+
+Faraz (Operations)

@@ -1,0 +1,10 @@
+From: Hamza Ali <hamza.ali@dba-team.example>
+To: oncall@lab.local
+Subject: Database storage almost full?
+
+Hi,
+
+The nightly report job failed with "No space left on device" on the database.
+The disk graph on the dashboard has been climbing all morning. Please check.
+
+Hamza

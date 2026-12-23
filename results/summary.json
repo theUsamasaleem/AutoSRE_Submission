@@ -1,0 +1,862 @@
+{
+  "generated": "2026-11-07T19:54:53",
+  "step_seconds": 10,
+  "classifier": {
+    "model": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "healthy": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "missing_config": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "traffic_overload": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "disk_full": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        }
+      },
+      "confusion": [
+        [
+          20,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20
+        ]
+      ],
+      "labels": [
+        "healthy",
+        "missing_config",
+        "traffic_overload",
+        "disk_full"
+      ]
+    },
+    "rule_baseline": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "healthy": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "missing_config": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "traffic_overload": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "disk_full": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        }
+      },
+      "confusion": [
+        [
+          20,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20
+        ]
+      ],
+      "labels": [
+        "healthy",
+        "missing_config",
+        "traffic_overload",
+        "disk_full"
+      ]
+    },
+    "stress_accuracy": {
+      "noise x3 + 80% of logs lost": {
+        "windows": 80,
+        "model": 1.0,
+        "model_macro_f1": 1.0,
+        "baseline": 1.0,
+        "baseline_macro_f1": 1.0,
+        "below_threshold": 0,
+        "model_confusion": [
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "baseline_confusion": [
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20
+          ]
+        ]
+      },
+      "milder faults than training": {
+        "windows": 69,
+        "model": 0.8841,
+        "model_macro_f1": 0.8958,
+        "baseline": 1.0,
+        "baseline_macro_f1": 1.0,
+        "below_threshold": 10,
+        "model_confusion": [
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            19
+          ]
+        ],
+        "baseline_confusion": [
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            19
+          ]
+        ]
+      },
+      "milder faults + noise x3 + 80% logs lost": {
+        "windows": 73,
+        "model": 0.8219,
+        "model_macro_f1": 0.8245,
+        "baseline": 0.9041,
+        "baseline_macro_f1": 0.9007,
+        "below_threshold": 11,
+        "model_confusion": [
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            11,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            19
+          ]
+        ],
+        "baseline_confusion": [
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            17,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            19
+          ]
+        ]
+      }
+    }
+  },
+  "end_to_end": {
+    "fault_runs": 60,
+    "detected": 60,
+    "recovered": 60,
+    "healthy_after": 60,
+    "diagnosis_accuracy": 1.0,
+    "sent_to_reviewer": 20,
+    "handover": 0,
+    "not_detected": 0,
+    "wrong_fix_merged": 0,
+    "detection": {
+      "n": 60,
+      "mean": 13.9,
+      "median": 3.0,
+      "max": 62,
+      "min": 2
+    },
+    "recovery": {
+      "n": 60,
+      "mean": 36.9,
+      "median": 22.0,
+      "max": 93,
+      "min": 21
+    },
+    "by_fault": {
+      "missing_config": {
+        "runs": 20,
+        "detected": 20,
+        "diagnosed_correctly": 20,
+        "baseline_correct": 20,
+        "resolved": 20,
+        "detection": {
+          "n": 20,
+          "mean": 2.0,
+          "median": 2.0,
+          "max": 2,
+          "min": 2
+        },
+        "recovery": {
+          "n": 20,
+          "mean": 21.0,
+          "median": 21.0,
+          "max": 21,
+          "min": 21
+        },
+        "statuses": {
+          "resolved": 20
+        }
+      },
+      "traffic_overload": {
+        "runs": 20,
+        "detected": 20,
+        "diagnosed_correctly": 20,
+        "baseline_correct": 20,
+        "resolved": 20,
+        "detection": {
+          "n": 20,
+          "mean": 2.6,
+          "median": 3.0,
+          "max": 4,
+          "min": 2
+        },
+        "recovery": {
+          "n": 20,
+          "mean": 21.6,
+          "median": 22.0,
+          "max": 23,
+          "min": 21
+        },
+        "statuses": {
+          "resolved": 20
+        }
+      },
+      "disk_full": {
+        "runs": 20,
+        "detected": 20,
+        "diagnosed_correctly": 20,
+        "baseline_correct": 20,
+        "resolved": 20,
+        "detection": {
+          "n": 20,
+          "mean": 37.0,
+          "median": 32.5,
+          "max": 62,
+          "min": 21
+        },
+        "recovery": {
+          "n": 20,
+          "mean": 68.0,
+          "median": 63.5,
+          "max": 93,
+          "min": 52
+        },
+        "statuses": {
+          "resolved": 20
+        }
+      }
+    },
+    "unresolved": []
+  },
+  "end_to_end_mild": {
+    "fault_runs": 60,
+    "detected": 52,
+    "recovered": 40,
+    "healthy_after": 41,
+    "diagnosis_accuracy": 0.8269,
+    "sent_to_reviewer": 20,
+    "handover": 11,
+    "not_detected": 8,
+    "wrong_fix_merged": 0,
+    "detection": {
+      "n": 52,
+      "mean": 38.4,
+      "median": 4.0,
+      "max": 142,
+      "min": 2
+    },
+    "recovery": {
+      "n": 40,
+      "mean": 74.0,
+      "median": 59.5,
+      "max": 173,
+      "min": 21
+    },
+    "by_fault": {
+      "missing_config": {
+        "runs": 20,
+        "detected": 20,
+        "diagnosed_correctly": 13,
+        "baseline_correct": 19,
+        "resolved": 13,
+        "detection": {
+          "n": 20,
+          "mean": 2.0,
+          "median": 2.0,
+          "max": 2,
+          "min": 2
+        },
+        "recovery": {
+          "n": 13,
+          "mean": 21.9,
+          "median": 21.0,
+          "max": 27,
+          "min": 21
+        },
+        "statuses": {
+          "handover": 7,
+          "resolved": 13
+        }
+      },
+      "traffic_overload": {
+        "runs": 20,
+        "detected": 12,
+        "diagnosed_correctly": 10,
+        "baseline_correct": 10,
+        "resolved": 7,
+        "detection": {
+          "n": 12,
+          "mean": 5.8,
+          "median": 4.0,
+          "max": 20,
+          "min": 3
+        },
+        "recovery": {
+          "n": 7,
+          "mean": 24.6,
+          "median": 23.0,
+          "max": 29,
+          "min": 22
+        },
+        "statuses": {
+          "handover": 4,
+          "not_detected": 8,
+          "resolved": 7,
+          "no_incident": 1
+        }
+      },
+      "disk_full": {
+        "runs": 20,
+        "detected": 20,
+        "diagnosed_correctly": 20,
+        "baseline_correct": 20,
+        "resolved": 20,
+        "detection": {
+          "n": 20,
+          "mean": 94.2,
+          "median": 88.5,
+          "max": 142,
+          "min": 59
+        },
+        "recovery": {
+          "n": 20,
+          "mean": 125.2,
+          "median": 119.5,
+          "max": 173,
+          "min": 90
+        },
+        "statuses": {
+          "resolved": 20
+        }
+      }
+    },
+    "unresolved": [
+      {
+        "seed": 91001,
+        "fault": "missing_config",
+        "status": "handover",
+        "reason": "low confidence after 2 windows (healthy 0.58 < 0.7); evidence kept for manual investigation"
+      },
+      {
+        "seed": 91005,
+        "fault": "missing_config",
+        "status": "handover",
+        "reason": "symptoms present but the classifier sees a healthy pattern; needs a person"
+      },
+      {
+        "seed": 91007,
+        "fault": "missing_config",
+        "status": "handover",
+        "reason": "symptoms present but the classifier sees a healthy pattern; needs a person"
+      },
+      {
+        "seed": 91010,
+        "fault": "missing_config",
+        "status": "handover",
+        "reason": "symptoms present but the classifier sees a healthy pattern; needs a person"
+      },
+      {
+        "seed": 91016,
+        "fault": "missing_config",
+        "status": "handover",
+        "reason": "symptoms present but the classifier sees a healthy pattern; needs a person"
+      },
+      {
+        "seed": 91018,
+        "fault": "missing_config",
+        "status": "handover",
+        "reason": "symptoms present but the classifier sees a healthy pattern; needs a person"
+      },
+      {
+        "seed": 91019,
+        "fault": "missing_config",
+        "status": "handover",
+        "reason": "symptoms present but the classifier sees a healthy pattern; needs a person"
+      },
+      {
+        "seed": 92000,
+        "fault": "traffic_overload",
+        "status": "not_detected",
+        "reason": "monitoring rule never fired"
+      },
+      {
+        "seed": 92001,
+        "fault": "traffic_overload",
+        "status": "handover",
+        "reason": "low confidence after 2 windows (traffic_overload 0.53 < 0.7); evidence kept for manual investigation"
+      },
+      {
+        "seed": 92003,
+        "fault": "traffic_overload",
+        "status": "not_detected",
+        "reason": "monitoring rule never fired"
+      },
+      {
+        "seed": 92004,
+        "fault": "traffic_overload",
+        "status": "not_detected",
+        "reason": "monitoring rule never fired"
+      },
+      {
+        "seed": 92005,
+        "fault": "traffic_overload",
+        "status": "not_detected",
+        "reason": "monitoring rule never fired"
+      },
+      {
+        "seed": 92006,
+        "fault": "traffic_overload",
+        "status": "handover",
+        "reason": "low confidence after 2 windows (traffic_overload 0.69 < 0.7); evidence kept for manual investigation"
+      },
+      {
+        "seed": 92007,
+        "fault": "traffic_overload",
+        "status": "not_detected",
+        "reason": "monitoring rule never fired"
+      },
+      {
+        "seed": 92009,
+        "fault": "traffic_overload",
+        "status": "handover",
+        "reason": "low confidence after 2 windows (traffic_overload 0.61 < 0.7); evidence kept for manual investigation"
+      },
+      {
+        "seed": 92010,
+        "fault": "traffic_overload",
+        "status": "not_detected",
+        "reason": "monitoring rule never fired"
+      },
+      {
+        "seed": 92011,
+        "fault": "traffic_overload",
+        "status": "handover",
+        "reason": "low confidence after 2 windows (healthy 0.58 < 0.7); evidence kept for manual investigation"
+      },
+      {
+        "seed": 92013,
+        "fault": "traffic_overload",
+        "status": "no_incident",
+        "reason": "no monitoring rule is breached in the window; request closed"
+      },
+      {
+        "seed": 92014,
+        "fault": "traffic_overload",
+        "status": "not_detected",
+        "reason": "monitoring rule never fired"
+      },
+      {
+        "seed": 92017,
+        "fault": "traffic_overload",
+        "status": "not_detected",
+        "reason": "monitoring rule never fired"
+      }
+    ]
+  },
+  "healthy": {
+    "runs": 20,
+    "false_alarms": 0,
+    "false_emails_closed": 20,
+    "changes_made": 0
+  },
+  "time_comparison": {
+    "missing_config": {
+      "agent": {
+        "n": 20,
+        "mean": 21.0,
+        "median": 21.0,
+        "max": 21,
+        "min": 21
+      },
+      "agent_failed_requests": 10368,
+      "fast team": {
+        "n": 20,
+        "mean": 128.0,
+        "median": 128.0,
+        "max": 128,
+        "min": 128
+      },
+      "fast team_failed_requests": 78692,
+      "fast team_reduction_pct": 83.6,
+      "typical team": {
+        "n": 20,
+        "mean": 218.0,
+        "median": 218.0,
+        "max": 218,
+        "min": 218
+      },
+      "typical team_failed_requests": 139123,
+      "typical team_reduction_pct": 90.4,
+      "slow / night": {
+        "n": 20,
+        "mean": 458.0,
+        "median": 458.0,
+        "max": 458,
+        "min": 458
+      },
+      "slow / night_failed_requests": 251691,
+      "slow / night_reduction_pct": 95.4
+    },
+    "traffic_overload": {
+      "agent": {
+        "n": 20,
+        "mean": 21.6,
+        "median": 22.0,
+        "max": 23,
+        "min": 21
+      },
+      "agent_failed_requests": 14628,
+      "fast team": {
+        "n": 20,
+        "mean": 128.7,
+        "median": 129.0,
+        "max": 130,
+        "min": 128
+      },
+      "fast team_failed_requests": 102197,
+      "fast team_reduction_pct": 83.2,
+      "typical team": {
+        "n": 20,
+        "mean": 218.7,
+        "median": 219.0,
+        "max": 220,
+        "min": 218
+      },
+      "typical team_failed_requests": 188995,
+      "typical team_reduction_pct": 90.1,
+      "slow / night": {
+        "n": 20,
+        "mean": 458.6,
+        "median": 459.0,
+        "max": 460,
+        "min": 458
+      },
+      "slow / night_failed_requests": 328384,
+      "slow / night_reduction_pct": 95.3
+    },
+    "disk_full": {
+      "agent": {
+        "n": 20,
+        "mean": 68.0,
+        "median": 63.5,
+        "max": 93,
+        "min": 52
+      },
+      "agent_failed_requests": 7167,
+      "fast team": {
+        "n": 20,
+        "mean": 163.1,
+        "median": 158.5,
+        "max": 188,
+        "min": 147
+      },
+      "fast team_failed_requests": 43785,
+      "fast team_reduction_pct": 58.3,
+      "typical team": {
+        "n": 20,
+        "mean": 253.1,
+        "median": 248.5,
+        "max": 278,
+        "min": 237
+      },
+      "typical team_failed_requests": 80308,
+      "typical team_reduction_pct": 73.1,
+      "slow / night": {
+        "n": 20,
+        "mean": 493.1,
+        "median": 488.5,
+        "max": 518,
+        "min": 477
+      },
+      "slow / night_failed_requests": 156547,
+      "slow / night_reduction_pct": 86.2
+    },
+    "all": {
+      "agent": {
+        "n": 60,
+        "mean": 36.9,
+        "median": 22.0,
+        "max": 93,
+        "min": 21
+      },
+      "agent_failed_requests": 10721,
+      "fast team": {
+        "n": 60,
+        "mean": 139.9,
+        "median": 129.0,
+        "max": 188,
+        "min": 128
+      },
+      "fast team_failed_requests": 74891,
+      "fast team_reduction_pct": 73.6,
+      "typical team": {
+        "n": 60,
+        "mean": 229.9,
+        "median": 219.0,
+        "max": 278,
+        "min": 218
+      },
+      "typical team_failed_requests": 136142,
+      "typical team_reduction_pct": 83.9,
+      "slow / night": {
+        "n": 60,
+        "mean": 469.9,
+        "median": 459.0,
+        "max": 518,
+        "min": 458
+      },
+      "slow / night_failed_requests": 245541,
+      "slow / night_reduction_pct": 92.1
+    },
+    "profiles_minutes": {
+      "fast team": {
+        "acknowledge": 2,
+        "investigate": 8,
+        "change_and_deploy": 10
+      },
+      "typical team": {
+        "acknowledge": 5,
+        "investigate": 15,
+        "change_and_deploy": 15
+      },
+      "slow / night": {
+        "acknowledge": 15,
+        "investigate": 30,
+        "change_and_deploy": 30
+      }
+    }
+  },
+  "safeguards": {
+    "unknown fault -> handover": {
+      "runs": 5,
+      "statuses": {
+        "handover": 5
+      },
+      "examples": [
+        "symptoms present but the classifier sees a healthy pattern; needs a person",
+        "symptoms present but the classifier sees a healthy pattern; needs a person"
+      ]
+    },
+    "invalid change -> rejected by validation": {
+      "runs": 5,
+      "statuses": {
+        "handover": 5
+      },
+      "examples": [
+        "proposed change failed validation; PR closed",
+        "proposed change failed validation; PR closed"
+      ]
+    },
+    "fix too small -> rejected by staging": {
+      "runs": 5,
+      "statuses": {
+        "handover": 5
+      },
+      "examples": [
+        "staging copy did not recover with the change; PR closed",
+        "staging copy did not recover with the change; PR closed"
+      ]
+    },
+    "reviewer rejects cleanup": {
+      "runs": 5,
+      "statuses": {
+        "handover": 5
+      },
+      "examples": [
+        "reviewer rejected the change; PR closed",
+        "reviewer rejected the change; PR closed"
+      ]
+    },
+    "second surge after merge -> rollback": {
+      "runs": 5,
+      "statuses": {
+        "rolled_back": 5
+      },
+      "examples": [
+        "verification failed; merge reverted and config restored",
+        "verification failed; merge reverted and config restored"
+      ]
+    }
+  }
+}
