@@ -113,7 +113,7 @@ def generate(db_path: Path = DB_PATH, train_per_label: int = TRAIN_RUNS_PER_LABE
         if verbose:
             print(f"  {split}: {n} runs x {len(LABELS)} labels")
     con.commit()
-    export_csv(con)
+    export_csv(con, db_path.parent)
     con.close()
     return counts
 
